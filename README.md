@@ -2,9 +2,8 @@
 
 #  Hi, I'm Kacie! 😊
 
-### cybersecurity student at kennesaw state university
+### graduate cybersecurity student at kennesaw state university
 
-*currently somewhere between “I know what I'm doing” and “let me ChatGPT that.”* 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-♡-black?style=flat-square)](https://www.linkedin.com/in/kacie-williams/)
 [![GitHub](https://img.shields.io/badge/GitHub-♡-black?style=flat-square)](https://github.com/kaciewill22-ai)
@@ -16,14 +15,10 @@
 ## about me
 
 ```text
-🎓  cybersecurity graduate student @ KSU
-🏠  building my own home lab
-🌱  figuring things out one project at a time
+cybersecurity graduate student @ KSU
 ```
 
-I like learning by **actually making things**. Most of the projects you'll find here started as a random idea that I thought would be fun to build. 
-
-I'm currently working on my career in cybersecurity while continuing to improve my programming, networking, Linux, and problem-solving skills. 
+I am currently working on my career in cybersecurity while continuing to improve my programming, networking, Linux, and problem-solving skills. 
 
 ---
 
@@ -41,10 +36,8 @@ Building out my home lab to get more hands-on experience with:
 
 ```text
 ☕ drink coffee
-🧶 crochet 
 🍪 bake new desserts
-🏋️ work out
-🐶 hang out with my corgi
+🐶 play fetch with my dog
 💻 make Markdown notes for my project ideas
 ```
 
@@ -60,8 +53,6 @@ If you're also learning something new or have an _internship opportunity_, **let
 
 <div align="center">
 
-### Thanks for stopping by! 
-
-*build something • learn something • repeat*
+### Thanks you! 
 
 </div>
