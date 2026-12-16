@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Hi, I'm Kacie! 😊
+#  Kacie Williams
 
 ### graduate cybersecurity student at kennesaw state university
 
@@ -18,7 +18,7 @@
 cybersecurity graduate student @ KSU
 ```
 
-I am currently working on my career in cybersecurity while continuing to improve my programming, networking, Linux, and problem-solving skills. 
+I am currently working on my career in cybersecurity.
 
 ---
 
@@ -35,10 +35,10 @@ Building out my home lab to get more hands-on experience with:
 ## things i do when i'm not coding
 
 ```text
-☕ drink coffee
-🍪 bake new desserts
-🐶 play fetch with my dog
-💻 make Markdown notes for my project ideas
+drink coffee☕️
+bake new desserts🍪
+play fetch with my dog🐶
+make Markdown notes for my project ideas💡
 ```
 
 ---
